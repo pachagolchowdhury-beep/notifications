@@ -8,7 +8,7 @@ toast = Notification(
     title="Hey dude",
     msg="Bet you don't wanna miss this!",
     duration="long",
-    icon= r"c:\Users\BISWAS\Downloads\snake\moon.png"
+    icon= r"path for your image!"
 )
 
 # Add a button that opens a website
@@ -21,7 +21,7 @@ toast.show()
 
 # --- Custom sound with pygame ---
 pygame.mixer.init()
-pygame.mixer.music.load(r"c:\Users\BISWAS\Downloads\snake\universfield-new-notification-033-480571.mp3")  # replace with your own file
+pygame.mixer.music.load(r"audio link!")  # replace with your own file
 pygame.mixer.music.play()
 
 while pygame.mixer.music.get_busy():
